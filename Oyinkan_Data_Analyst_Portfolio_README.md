@@ -31,7 +31,6 @@ My experience covers HR analytics, healthcare data, and business performance tra
 **Highlights:**
 - Designed an interactive retention dashboard by department and experience level.  
 - Tracked turnover and satisfaction KPIs.  
-🔗 [View Dashboard](#)
 
 ---
 
@@ -41,7 +40,6 @@ My experience covers HR analytics, healthcare data, and business performance tra
 **Highlights:**
 - Cleaned and analyzed patient data using Python (Pandas).  
 - Built visuals on treatment success rates and demographics.  
-🔗 [View Dashboard](#)
 
 ---
 
@@ -51,7 +49,7 @@ My experience covers HR analytics, healthcare data, and business performance tra
 **Highlights:**
 - Wrote SQL queries to identify high-value customers.  
 - Visualized customer churn and loyalty using Python.  
-🔗 [View Notebook](#)
+
 
 ---
 
@@ -61,7 +59,7 @@ My experience covers HR analytics, healthcare data, and business performance tra
 **Highlights:**
 - Built Power BI dashboards tracking KPIs across products and regions.  
 - Automated Excel summaries for quick reporting.  
-🔗 [View Dashboard](#)
+
 
 ---
 
@@ -90,10 +88,9 @@ My experience covers HR analytics, healthcare data, and business performance tra
 ---
 
 ## 📞 Contact
-📧 Email: yourname@email.com  
-🔗 LinkedIn: [your LinkedIn link]  
-💻 Tableau: [your Tableau profile]  
-📊 Power BI: [your Power BI link]  
+📧 Email: alaooyinkansola78@gmail.com  
+🔗 LinkedIn:www.linkedin.com/in/da-oyinkansola-alao
+💻 Tableau: https://public.tableau.com/app/profile/oyinkansola.alao
 🐙 GitHub: [your GitHub profile]
 
 ---
